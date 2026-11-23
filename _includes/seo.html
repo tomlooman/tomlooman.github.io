@@ -26,7 +26,12 @@
   {%- assign author_twitter = author.twitter | replace: "@", "" -%}
 {%- endif -%}
 
-{%- assign page_large_image = page.header.og_image | default: page.header.overlay_image | default: page.header.image | absolute_url | escape -%}
+{%- comment -%}Use the same coverImage as the site's post thumbnails.{%- endcomment -%}
+{%- assign page_cover_image = page.coverImage | default: nil -%}
+{%- if page_cover_image -%}
+  {%- assign page_cover_image = page_cover_image | prepend: "/assets/images/" -%}
+{%- endif -%}
+{%- assign page_large_image = page.header.og_image | default: page_cover_image | default: page.header.overlay_image | default: page.header.image | absolute_url | escape -%}
 {%- assign page_teaser_image = page.header.teaser | default: site.og_image | absolute_url | escape -%}
 {%- assign site_og_image = site.og_image | absolute_url | escape -%}
 {%- assign og_image_alt = page.header.og_image_alt | default: site.og_image_alt | escape -%}

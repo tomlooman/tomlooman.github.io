@@ -17,7 +17,6 @@ tags:
 coverImage: "Thumb_Course_CPP_HeroVariant_2_UE5_900.jpg"
 excerpt: "My Unreal Engine 5 C++ course has been rebuilt with 30+ hours of new lessons, updated gameplay systems, and a refined curriculum."
 header:
-  og_image: "/assets/images/Thumb_Course_CPP_HeroVariant_2_UE5_900.jpg"
   overlay_image: "assets/images/courses/CourseCPP_HeroBanner_2.jpg"
   actions:
     - label: "View Course Page"
