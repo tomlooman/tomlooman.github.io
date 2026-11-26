@@ -2,7 +2,7 @@
 title: "Unreal Engine C++ Tutorials"
 date: 2017-12-08
 layout: single
-last_modified_at: 05-02-2026
+last_modified_at: 26-11-2026
 permalink: /unreal-engine-cpp-tutorials/
 coverImage: "Thumb_Blog_Hero_2026_900.jpg"
 redirects_from:
@@ -14,18 +14,18 @@ toc: true
 
 A collection of Unreal Engine C++ Tutorials that I have created over the years. This page includes a wide range of topics such as guides, sample game projects, specific C++ game features, tips & tricks, etc.
 
-## Getting Started with C++
+## Getting Started with C++ Guide
 
 Start with my long form [Complete Guide to Unreal Engine C++](/unreal-engine-cpp-guide) article. The C++ Guide covers many of the essential programming concepts you will use day to day in Unreal Engine. I recommend bookmarking it to keep as a reference guide when watching programming tutorials or following my C++ Course.
 
-## "Project Orion" a Multiplayer Action Roguelike Sample Game
+## "Project Orion" Open-Source Sample Game
 
 The Co-op Action Roguelike Sample Game (Codenamed "Project Orion") is **open-source on GitHub and the most advanced and complete sample project I have built for Unreal Engine** over the years. It comes with a large number of features you need to build games including a framework with a custom Ability System, enemy AI, full multiplayer support and a range of optimization tricks. You can find the [full breakdown on the new Orion Sample Game project page](/unreal-engine-sample-game-action-roguelike) along with the full source code.
 
 {: .notice--info }
 This project is what you build in the **Professional Game Development in C++ and Unreal Engine 5** Course (minus some of the later additions and experiments found on the Main Branch in GitHub). If you want to learn exactly how to build this, the reasoning behind every line of code, and tons more tips and tricks we cover along the way, check out my **[Unreal Engine C++ course](https://tomlooman.com/courses/unrealengine-cpp/)**!
 
-[![](/assets/images/Course_HeroBanner_TwoSplit_Narrow_1200.jpg)](/unreal-engine-sample-game-action-roguelike)
+[![](/assets/images/CourseCPP_HeroBanner_2.jpg)](/unreal-engine-sample-game-action-roguelike)
 *Left: Combat with Enemy AI, Buffs, Abilities, and multiplayer support. Right: Blackhole Ability sucking up the environment.*
 
 ## C++ Gameplay Framework Guide
