@@ -64,8 +64,7 @@ Whether you have been programming for a decade or are only just getting started.
 
 The course packs **15+ years of Unreal Engine C++ experience** into a structured and industry-proven learning path. Besides the lessons there are 7 challenging assignments to complete. Each assignment reinforces the concepts covered in the lessons and asks the student to explore the engine on their own. This truly builds the required skills to become a competent developer with the engine. As a result my courses have been adopted by dozens of AAA game studios around the world for their onboarding and training needs.
 
-
-<div class="wide-content" id="studio-logos"  data-course-id="1"></div>
+{%  include inline-sales-banner.html %}
 
 ## What makes this course different?
 
@@ -95,7 +94,7 @@ Even experienced Unreal developers discover new techniques and best practices th
 - Students in game development (or computer science)
 - Technical artists who want to confidently work in Unreal Engine C++.
 
-{%  include inline-sales-banner.html %}
+<div class="wide-content" id="studio-logos"  data-course-id="1"></div>
 
 ## Built Around Professional Development
 
