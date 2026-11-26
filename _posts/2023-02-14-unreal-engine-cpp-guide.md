@@ -1,7 +1,7 @@
 ---
 title: "Unreal Engine C++ Complete Guide"
 date: 2023-02-14
-last_modified_at: 20-09-2026
+last_modified_at: 26-11-2026
 categories: 
   - "C++ Programming"
 tags:
@@ -16,7 +16,7 @@ excerpt: "The complete reference guide to C++ for Unreal Engine game development
 
 Getting started with Unreal Engine C++ can be a bit of a struggle. The resources online have no clear path to follow or fail to explain the _Unrealisms_ you'll encounter. In this article, I'll attempt to give you an overview of many unique aspects of Unreal's C++ (`TObjectPtr`, Delegates, etc.) and briefly go over some of the native C++ features (pointers, macros, interfaces) and how they are used in the context of Unreal Engine. It's a compilation of the many different concepts that you will face when working in C++ and Unreal Engine on a daily basis.
 
-Throughout the article, I will be using code snippets from ["Project Orion" a Co-op Action Roguelike Sample Game](/unreal-engine-sample-game-action-roguelike). You can browse the source code on [GitHub](https://github.com/tomlooman/ActionRoguelike).
+Throughout the article, I will be using code snippets from the open-source ["Project Orion" Sample Game](/unreal-engine-sample-game-action-roguelike).
 
 {: .notice--info }
 **Note**: This guide should help you understand the specifics of C++ within Unreal Engine. To have a starting point and reference guide while diving into the hands-on tutorials that demonstrate the practical use of C++ for your game. **This guide is extensive, don't forget to bookmark it!**
@@ -109,16 +109,16 @@ If you want to create a new object outside the constructor, you instead use [New
 
 ### TObjectPtr\<T\>
 
-In Unreal Engine 5 a new concept was introduced called `TObjectPtr<T>` to replace raw pointers (eg. `UCameraComponent*`) in header files with UProperties. This benefits the new systems such as virtualized assets among other things which is why it's the new standard moving forward. The example above will now look as follows.
+In Unreal Engine 5 a new concept was introduced called `TObjectPtr<T>` to replace raw pointers (eg. `UCameraComponent*`) in header files with `UPROPERTY()`. This benefits the new systems such as virtualized assets and incremental garbage collection. The example above will now look as follows.
 
 ```cpp
 UPROPERTY(VisibleAnywhere)
 TObjectPtr<UCameraComponent> CameraComp;
 ```
 
-These benefits are for the editor only and in shipped builds it will function identically to raw pointers. You may continue to use raw pointers, but it's advised by Epic to move over to using `TObjectPtr` whenever possible.
-
 `TObjectPtr<T>` is only for the member properties in the headers, your C++ code in .cpp files continues to use raw pointers as there is no benefit to using `TObjectPtr<T>` in functions and short-lived scope.
+
+**Note:** In early versions of UE5 this was editor-only behavior and your game would ship with TObjectPtr converted back to raw pointers, they have since changed this behavior to support [incremental garbage collection](https://dev.epicgames.com/documentation/unreal-engine/incremental-garbage-collection-in-unreal-engine).
 
 ### Pointers to Assets
 
@@ -145,7 +145,7 @@ Now in the [class file of the projectile attack](https://github.com/tomlooman/Ac
 UNiagaraFunctionLibrary::SpawnSystemAttached(CastingEffect, Character->GetMesh(), HandSocketName, FVector::ZeroVector, FRotator::ZeroRotator, EAttachLocation::SnapToTarget, true);
 ```
 
-Note: In this example, we didn't check whether `CastingEffect` is a `nullptr` before attempting to use it, the `SpawnEmitterAttached` function already does that and won't crash if it wasn't assigned a valid particle system.
+**Note:** In this example, we didn't check whether `CastingEffect` is a `nullptr` before attempting to use it, the `SpawnSystemAttached` function already handles that and won't crash if it wasn't assigned a valid particle system.
 
 ## Period '.' and Arrow operator '->' (Accessing Variables/Functions)
 
@@ -772,16 +772,16 @@ You can read more about [automatic updating of references](https://docs.unrealen
 {: .notice--info }
 __"This will be changing a bit in UE5. The GC will no longer clear `UPROPERTY` + `RawPtr`/`TObjectPtr` references (even for Actors) but instead mark them as garbage (`MarkAsGarbage()`) and not GC them. The only way to clear the memory will be to null the reference or use weak pointers."__ - [Ari Arnbjörnsson](https://twitter.com/flassari/status/1528668001901617152).
 
-## TWeakObjPtr\<T\>
+## TWeakObjectPtr\<T\>
 
 _Weak Object Pointer_. This is similar to pointers like `UObject*`, except that we tell the engine that we don't want to hold onto the memory or object if we are the last piece of code referencing it. UObjects are automatically destroyed and garbage collected when no code is holding a (hard) reference to it. Use weak object pointers carefully to ensure objects are GC'ed when needed.
 
 ```cpp
 // UGameAbility derived from UObject
-TWeakObjectPtr<UGameAbility> MyReferencedAbility;
+TWeakObjectPtr<UGameAbility> MyWeaklyReferencedAbility;
 ```
 
-Now we don't try to hold onto the object explicitly and it can be garbage collected safely. Before accessing the object, we must call `.Get()` which will attempt to retrieve the object from the internal object array and make sure it's valid. If it's no longer a valid object, a `nullptr` is returned instead.
+Now the system doesn't hold onto the object explicitly and it can be garbage collected safely. Before accessing the object, we must call `.Get()` which will attempt to retrieve the object from the internal object array and make sure it's valid. If it's no longer a valid object, a `nullptr` is returned instead.
 
 ```cpp
 UGameAbility* Ability = MyReferencedAbility.Get();
@@ -848,26 +848,9 @@ I hope this article provided you with some new insight into C++ and how it's use
 
 As always, [follow me on Twitter/X](https://twitter.com/t_looman) for more Unreal Engine insights!
 
-## On The Horizon...
-
-Things that didn't quite make it in yet or require a more detailed explanation in the current sections. Leave your suggestions in the comments!
-
-- Unreal Header Tool / Unreal Build Tool (”Unreal Build System”)
-- Project Structure (Game, Engine, build.cs, Target, binaries, .uproject)
-- Including other classes (and how to find their path)
-- Hot Reloading & Live Coding in UE5.0
-- IDE recommendations and setup
-- Timers, Async actions (Latent), Multi-threading
-- Game Class Hierarchy and most commonly used classes (primer).
-- virtual/override keywords. (”Virtual Functions and Polymorphism”)
-- 'const' keyword & const correctness
-- Operator Overloading (examples of where Unreal has done so, eg. with FString when used with logging)
-
 ## References & Further Reading
 
+- [More C++ Tutorials](/unreal-engine-cpp-tutorials/)
 - [Laura's C++ Speedrun](https://landelare.github.io/2023/01/07/cpp-speedrun.html)
 - [Why C++ In Unreal Engine Isn't That Scary?](https://dev.epicgames.com/community/learning/tutorials/Ml0p/why-c-in-unreal-engine-isn-t-that-scary)
-- [Gameplay Framework Classes Primer](/unreal-engine-gameplay-framework)
 - [Introduction to Unreal C++ Programming](https://dev.epicgames.com/documentation/en-us/unreal-engine/programming-with-cplusplus-in-unreal-engine)
-- [Gameplay Framework Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/gameplay-classes-in-unreal-engine)
-- [Gameplay Programming Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/programming-in-the-unreal-engine-architecture)
