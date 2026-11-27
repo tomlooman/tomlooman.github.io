@@ -9,7 +9,7 @@
         and 
         <a href="{{ '/courses/unrealengine-optimization/' | relative_url }}">Game Optimization</a>
         with code <code>{{ site.data.sale.coupon_code | escape }}</code>.
-        <br>Ends {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} UTC.
+        <br>Ends {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} PST.
         </p>
            <div
             id="sales-banner-timer"
@@ -20,7 +20,7 @@
             <span class="sales-countdown" role="timer" aria-live="off">
                 Ends
                 <time datetime="{{ site.data.sale.ends_at | escape }}">
-                {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} UTC
+                {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} PST
                 </time>
             </span>
             </div>
