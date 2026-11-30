@@ -2,24 +2,24 @@ export const Prices = {
     // C++ Course
     1: {
         INDIE_BASIC: 349,
-        INDIE_BASIC_DISCOUNTED: 229, // Change to null to remove discount
+        INDIE_BASIC_DISCOUNTED: 249, // Change to null to remove discount
         INDIE_PAYMENT_PLAN: 65, // Price per month
-        INDIE_PAYMENT_PLAN_DISCOUNTED: 39,
-        INDIE_COUPON_CODE: "BLACKFRIDAY", // e.g. "COMMUNITY15"
+        INDIE_PAYMENT_PLAN_DISCOUNTED: 48,
+        INDIE_COUPON_CODE: "CYBERMONDAY", // e.g. "COMMUNITY15"
         PRO: 695,
         PRO_DISCOUNTED: 595,
-        PRO_COUPON_CODE: "BLACKFRIDAY",
+        PRO_COUPON_CODE: "CYBERMONDAY",
     },
     // Optimization Course
     2: {
         INDIE_BASIC: 395,
-        INDIE_BASIC_DISCOUNTED: 259,
+        INDIE_BASIC_DISCOUNTED: 295,
         INDIE_PAYMENT_PLAN: 69,
-        INDIE_PAYMENT_PLAN_DISCOUNTED: 47,
-        INDIE_COUPON_CODE: "BLACKFRIDAY",
+        INDIE_PAYMENT_PLAN_DISCOUNTED: 52,
+        INDIE_COUPON_CODE: "CYBERMONDAY",
         PRO: 795,
         PRO_DISCOUNTED: 695,
-        PRO_COUPON_CODE: "BLACKFRIDAY",
+        PRO_COUPON_CODE: "CYBERMONDAY",
     }
 };
 

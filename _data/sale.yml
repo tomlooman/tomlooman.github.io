@@ -1,3 +1,4 @@
-ends_at: "2026-11-27T23:59:00-08:00"
-coupon_code: "BLACKFRIDAY"
+ends_at: "2026-12-05T00:00:00-08:00"
+ends_at_label: "December 4th 23:59 PST"
+coupon_code: "CYBERMONDAY"
 sticky_banner_countdown_days: 5

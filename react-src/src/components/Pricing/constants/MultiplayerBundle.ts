@@ -27,17 +27,22 @@ export interface BundlePlans {
 export const CppMultiplayerBundle: BundlePlans = {
     indieBasic: {
         price: 444,
-        salePrice: 324,
-        couponCode: "BLACKFRIDAY",
+        salePrice: 344,
+        couponCode: "CYBERMONDAY",
         checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907161",
     },
     indiePaymentPlan: {
         price: 79,
-        salePrice: 55,
-        couponCode: "BLACKFRIDAY",
+        salePrice: 62,
+        couponCode: "CYBERMONDAY",
         checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907166",
     },
-    pro: { price: 790, checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907162" },
+    pro: {
+        price: 790,
+        salePrice: 690,
+        couponCode: "CYBERMONDAY",
+        checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907162",
+    },
 };
 
 export function isBundlePlanReady(plan: BundlePlan | null): plan is BundlePlan & { checkoutUrl: string } {

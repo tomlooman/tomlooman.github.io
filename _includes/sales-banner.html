@@ -4,12 +4,12 @@
     <div id="sales-banner" class="sales-banner">
     <div class="sales-banner-inner">
         <p id="sales-banner-text">
-        🎉 <strong>Save up to 40%</strong> this <strong>Black Friday</strong> on
+        ⚡ <strong>Save up to 30%</strong> during <strong>CYBERMONDAY</strong> on
         <a href="{{ '/courses/unrealengine-cpp/' | relative_url }}">UE5 C++</a>
         and 
         <a href="{{ '/courses/unrealengine-optimization/' | relative_url }}">Game Optimization</a>
         with code <code>{{ site.data.sale.coupon_code | escape }}</code>.
-        <br>Ends {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} PST.
+        <br>Ends {{ site.data.sale.ends_at_label | escape }}.
         </p>
            <div
             id="sales-banner-timer"
@@ -20,7 +20,7 @@
             <span class="sales-countdown" role="timer" aria-live="off">
                 Ends
                 <time datetime="{{ site.data.sale.ends_at | escape }}">
-                {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} PST
+                {{ site.data.sale.ends_at_label | escape }}
                 </time>
             </span>
             </div>

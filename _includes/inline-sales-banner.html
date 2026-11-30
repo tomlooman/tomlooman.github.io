@@ -7,20 +7,20 @@
     style="background-image: url('{{ '/assets/images/banner_full_gray.svg' | relative_url }}')"
     aria-labelledby="anniversary-offer-title"
   >
-    <p class="anniversary-offer__eyebrow">Black Friday SALE</p>
+    <p class="anniversary-offer__eyebrow">Cyber Monday Sale</p>
 
     <h2 id="anniversary-offer-title">
       Build Your Skills. Build Better Games.
     </h2>
 
     <p class="anniversary-offer__description">
-    <strong>Save up to 40%</strong> across courses with code
+    <strong>Save up to 30%</strong> across courses with code
     <code class="anniversary-offer__code">{{ site.data.sale.coupon_code | escape }}</code>.
-    <br>Offer ends {{ site.data.sale.ends_at | date: "%B %-d at %H:%M" }} PST.
+    <br>Offer ends {{ site.data.sale.ends_at_label | escape }}.
     </p>
 
     <div data-sign-up-button>
-      <a class="btn btn--info anniversary-offer__button" href="#pricing-options">View Black Friday Offer</a>
+      <a class="btn btn--info anniversary-offer__button" href="#pricing-options">View Cyber Monday Offer</a>
     </div>
   </section>
 </div>
