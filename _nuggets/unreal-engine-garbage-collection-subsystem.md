@@ -38,34 +38,31 @@ The below code sample is taken directly from Project Orion, it's a rather simple
 Orion also changes the timer of the forced Resume to 300 seconds instead of 30 seconds.
 
 `````cpp
-void URogueGarbageCollectorSubsystem::CheckIsGCAllowed()
-{
-	URogueGameInstance* GI = CastChecked<URogueGameInstance>(GetGameInstance());
-	
-	// Design Note
-	// - We assume ANY enemy with a target sets the whole world into a "Combat" state, that's not neccessarily useful enough as we may still be in some kind of 'downtime' depending on the game design
-	// - we may just look for a TAG in the world state, or on players, or any PAWN instead of looking for having a valid attack target.
+URogueGameInstance* GI = CastChecked<URogueGameInstance>(GetGameInstance());
 
-	bool bAnyMonsterInCombat = false;
-	// Ideally we check against a TAG rather than a specific object's enemy target
-	for (TWeakObjectPtr<APawn> AliveMonster : GI->AliveMonsters)
-	{	
-		ARogueAICharacter* EnemyMonster = Cast<ARogueAICharacter>(AliveMonster.Get());
-		if (EnemyMonster && IsValid(EnemyMonster->GetTargetActor()))
-		{
-			bAnyMonsterInCombat = true;
-			break;
-		}
-	}
-	
-	if (bAnyMonsterInCombat)
-	{
-		GEngine->PauseGarbageCollection();
-	}
-	else
-	{
-		GEngine->ResumeGarbageCollection();
-	}
+// Design Note
+// - We assume ANY enemy with a target sets the whole world into a "Combat" state, that's not neccessarily useful enough as we may still be in some kind of 'downtime' depending on the game design
+// - we may just look for a TAG in the world state, or on players, or any PAWN instead of looking for having a valid attack target.
+
+bool bAnyMonsterInCombat = false;
+// Ideally we check against a TAG rather than a specific object's enemy target
+for (TWeakObjectPtr<APawn> AliveMonster : GI->AliveMonsters)
+{	
+  ARogueAICharacter* EnemyMonster = Cast<ARogueAICharacter>(AliveMonster.Get());
+  if (EnemyMonster && IsValid(EnemyMonster->GetTargetActor()))
+  {
+      bAnyMonsterInCombat = true;
+      break;
+  }
+}
+
+if (bAnyMonsterInCombat)
+{
+  GEngine->PauseGarbageCollection();
+}
+else
+{
+  GEngine->ResumeGarbageCollection();
 }
 ```````
 
