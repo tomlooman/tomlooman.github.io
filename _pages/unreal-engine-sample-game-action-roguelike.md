@@ -148,7 +148,7 @@ You can get a quick overview by checking out the [initial commit](https://github
 The project uses [Niagara Data Channels for impact decals](/unreal-engine-niagara-data-channels/) to reduce CPU overhead from short-living VFX. The current implementation is only for the impact decals in the data-oriented projectiles. 
 
 ### Garbage Collection Pause/Resume (Memory Management)
-The default timer for handling Garbage Collection is not good enough in most cases for proper frame pacing. You can take back control and [pause/resume the garbage collector](/unreal-engine-garbage-collector-subsystem/) logic during (intense) combat and other CPU bottlenecked situations.
+The default timer for handling Garbage Collection is not good enough in most cases for proper frame pacing. You can take back control and [pause/resume the garbage collector](/unreal-engine-garbage-collection-subsystem/) logic during (intense) combat and other CPU bottlenecked situations.
 
 ## Explore Project Orion
 
