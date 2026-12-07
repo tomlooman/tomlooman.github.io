@@ -56,7 +56,7 @@ A sample of the optimization concepts in this project includes:
 
 There is a LOT to explore in this project, visit the [Project Overview page](/unreal-engine-sample-game-action-roguelike#performance--optimization) for more details on these optimizations. I am constantly expanding the game and it will continue to receive more optimizations.
 
-{% assign all_posts = site.posts | sort: "date" | reverse %}
+{% assign all_posts = site.posts | concat: site.nuggets | sort: "date" | reverse %}
 
 ## A Selection of 'Profiling & Optimization' Tutorials
 

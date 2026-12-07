@@ -102,7 +102,7 @@ With DoD you can easily manage thousands of projectiles, which becomes a major c
 
 At the time of writing the projectiles are experimental and can be enabled by defining `USE_DATA_ORIENTED_PROJECTILES 1` (defaults to `0`) and re-compiling the project. When enabled, both the player and enemies will use these struct-based projectiles instead of Actors.
 
-#### Thousands of Lootables
+#### Thousands of Pickups
 
 When killing an enemy, a thousand little coins spawn around the corpse. These are entirely implemented using data-oriented principles instead of Actors. They render using a single `InstancedStaticMeshComponent` (Alternatively could be driven using Niagara). You can find more about this feature in `URoguePickupSubsystem`.
 
@@ -146,6 +146,9 @@ You can get a quick overview by checking out the [initial commit](https://github
 ### Niagara Data Channels
 
 The project uses [Niagara Data Channels for impact decals](/unreal-engine-niagara-data-channels/) to reduce CPU overhead from short-living VFX. The current implementation is only for the impact decals in the data-oriented projectiles. 
+
+### Garbage Collection Pause/Resume (Memory Management)
+The default timer for handling Garbage Collection is not good enough in most cases for proper frame pacing. You can take back control and [pause/resume the garbage collector](/unreal-engine-garbage-collector-subsystem/) logic during (intense) combat and other CPU bottlenecked situations.
 
 ## Explore Project Orion
 
