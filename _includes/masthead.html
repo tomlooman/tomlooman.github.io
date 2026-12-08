@@ -2,8 +2,9 @@
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+    <nav id="site-nav" class="masthead__menu">
+      {% comment %}The theme binds its overflow script to nav.greedy-nav. Keep its styling class on the inner div.{% endcomment %}
+      <div class="greedy-nav">
         {% unless logo_path == empty %}
           <a class="site-logo" href="{{ '/' | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
@@ -36,13 +37,13 @@
             <i class="fas fa-search"></i>
           </button>
           {% endif %}
-          <button class="greedy-nav__toggle hidden" type="button">
+          <button class="greedy-nav__toggle hidden" type="button" aria-controls="masthead-overflow" aria-expanded="false">
             <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Toggle menu" }}</span>
             <div class="navicon"></div>
           </button>
-          <ul class="hidden-links hidden"></ul>
+          <ul id="masthead-overflow" class="hidden-links hidden"></ul>
         </div>
-      </nav>
-    </div>
+      </div>
+    </nav>
   </div>
 </div>

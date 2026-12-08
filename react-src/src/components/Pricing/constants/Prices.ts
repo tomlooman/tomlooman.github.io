@@ -5,10 +5,10 @@ export const Prices = {
         INDIE_BASIC_DISCOUNTED: 249, // Change to null to remove discount
         INDIE_PAYMENT_PLAN: 65, // Price per month
         INDIE_PAYMENT_PLAN_DISCOUNTED: 48,
-        INDIE_COUPON_CODE: "CYBERMONDAY", // e.g. "COMMUNITY15"
+        INDIE_COUPON_CODE: "HOLIDAY", // e.g. "COMMUNITY15"
         PRO: 695,
         PRO_DISCOUNTED: 595,
-        PRO_COUPON_CODE: "CYBERMONDAY",
+        PRO_COUPON_CODE: "HOLIDAY",
     },
     // Optimization Course
     2: {
@@ -16,10 +16,10 @@ export const Prices = {
         INDIE_BASIC_DISCOUNTED: 295,
         INDIE_PAYMENT_PLAN: 69,
         INDIE_PAYMENT_PLAN_DISCOUNTED: 52,
-        INDIE_COUPON_CODE: "CYBERMONDAY",
+        INDIE_COUPON_CODE: "HOLIDAY",
         PRO: 795,
         PRO_DISCOUNTED: 695,
-        PRO_COUPON_CODE: "CYBERMONDAY",
+        PRO_COUPON_CODE: "HOLIDAY",
     }
 };
 

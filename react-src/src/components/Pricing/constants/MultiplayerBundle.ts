@@ -28,19 +28,19 @@ export const CppMultiplayerBundle: BundlePlans = {
     indieBasic: {
         price: 444,
         salePrice: 344,
-        couponCode: "CYBERMONDAY",
+        couponCode: "HOLIDAY",
         checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907161",
     },
     indiePaymentPlan: {
         price: 79,
         salePrice: 62,
-        couponCode: "CYBERMONDAY",
+        couponCode: "HOLIDAY",
         checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907166",
     },
     pro: {
         price: 790,
         salePrice: 690,
-        couponCode: "CYBERMONDAY",
+        couponCode: "HOLIDAY",
         checkoutUrl: "https://courses.tomlooman.com/purchase?product_id=6907162",
     },
 };

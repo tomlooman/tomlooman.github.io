@@ -1,6 +1,6 @@
 ---
 layout: salespage
-show_multiplayer_addon: false
+show_multiplayer_addon: true
 title: "Professional Game Development in C++ and Unreal Engine 5"
 permalink: /courses/unrealengine-cpp/
 coverImage: "Thumb_Course_CPP_HeroVariant_2_UE5_900.jpg"
