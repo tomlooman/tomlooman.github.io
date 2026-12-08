@@ -20,7 +20,7 @@ layout: single
 
 Letting Unreal’s Garbage Collection run during combat is generally a bad idea as it can hitch your game, but it happens in UE5 by default! In this short tutorial I explain how to take back control and fix your garbage collection hitches.
 
-Unreal doesn't understand your gameplay and just collects garbage every 60 seconds. Even in moments you may already be CPU bottlenecked, causing stutters. You are essentially gambling whether there will be CPU time available every minute, with no guarantees or checks in place. It's simple enough to fix this by tying the GC mechanism to your game state, like whether any combat is currently happening. I have included an implementation example to Orion which you can find on [GitHub: RogueGarbageCollectionSubsystem.cpp](https://github.com/tomlooman/ActionRoguelike/blob/master/Source/ActionRoguelike/Performance/RogueGarbageCollectorSubsystem.cpp).
+**Unreal Engine does not understand your gameplay and just collects garbage every 60 seconds**. Even in moments you may already be CPU bottlenecked, causing stutters. You are essentially gambling whether there will be CPU time available every minute, with no guarantees or checks in place. It's simple enough to fix this by tying the GC mechanism to your game state, like whether any combat is currently happening. I have included an implementation example to Orion which you can find on [GitHub: RogueGarbageCollectionSubsystem.cpp](https://github.com/tomlooman/ActionRoguelike/blob/master/Source/ActionRoguelike/Performance/RogueGarbageCollectorSubsystem.cpp).
 
 ## Controlling when Garbage Collection can run
 
