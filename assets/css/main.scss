@@ -9,6 +9,7 @@ $typeface: "Manrope", "Roboto", "Arial", sans-serif;
 $typeface-heading: "Inter Tight", "Manrope", "Roboto", "Arial", sans-serif;
 $color-blue: #103D59;
 $color-blue-accent: #1A5273;
+$color-blue-tint: mix(#fff, $color-blue-accent, 90%);
 $color-orange: #ffa04a;
 $color-burnt-orange: #812c13;
 $color-offer-orange: #c84d24;
@@ -86,6 +87,9 @@ html {
 
 a {
   color: $color-orange;
+}
+
+a, .masthead__group > span {
   font-weight: 500;
   font-family: $typeface-heading;
 }
@@ -168,10 +172,17 @@ h3, h4 {
 }
 
 .notice--info {
-  background-color: $color-lightgray;
-  border-width: 1px;
-  border-style: solid;
-  border-color: $color-orange;
+  background-color: $color-blue-tint;
+  border: 1px solid $color-blue-accent;
+  color: $color-blue;
+
+  a {
+    color: $color-blue-accent;
+
+    &:hover {
+      color: $color-blue;
+    }
+  }
 }
 
 .text-comment {
@@ -283,18 +294,25 @@ div.highlighter-rouge, figure.highlight {
 
 .toc {
   font-family: $typeface;
-  border: 1px solid $color-orange;
+  border: 1px solid $color-blue-accent;
   border-radius: 4px;
-  background-color: #eaeff8;
+  background-color: $color-blue-tint;
 }
 
 .toc .nav__title {
-  color: #7a8288;
-  background-color: #eaeff8;;
+  color: #fff;
+  background-color: $color-blue;
 }
 
-.toc .active a {
-  color: $color-orange;
+.toc .toc__menu a {
+  color: $color-blue;
+  background-color: transparent;
+}
+
+.toc .toc__menu a:hover,
+.toc .active > a {
+  color: #fff;
+  background-color: $color-blue-accent;
 }
 
 .nav__list .nav__items {
@@ -325,6 +343,7 @@ div.highlighter-rouge, figure.highlight {
 
 .site-title {
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .masthead {
@@ -340,6 +359,41 @@ div.highlighter-rouge, figure.highlight {
 .masthead__inner-wrap {
   font-family: $typeface;
   padding: 0em;
+}
+
+.masthead__controls {
+  display: contents;
+}
+
+@media (min-width: $max-width) {
+  // Let the right gutter shrink before links move into the overflow menu.
+  .masthead__inner-wrap::after {
+    content: "";
+    width: calc((100% - #{$max-width}) / 2);
+  }
+
+  .masthead__menu {
+    flex-shrink: 0;
+    width: max-content;
+    max-width: 100%;
+    margin-inline-start: auto;
+  }
+
+  .masthead__controls {
+    display: flex;
+    align-items: center;
+    width: $max-width;
+    min-width: 0;
+  }
+
+  .greedy-nav .visible-links {
+    justify-content: flex-start;
+
+    // Align the first pill with the content inside #main.
+    > li.masthead__menu-item--first > * {
+      margin-inline-start: 1rem;
+    }
+  }
 }
 
 .masthead__menu-item {
@@ -376,6 +430,72 @@ div.highlighter-rouge, figure.highlight {
 
 .greedy-nav a:hover {
     color: #FFF;
+}
+
+.greedy-nav .visible-links {
+  align-items: center;
+
+  > li > a {
+    margin-inline: 0.125rem;
+    padding: 0.225em 0.5rem;
+  }
+
+  .masthead__group {
+    margin-inline: 0.4375rem;
+  }
+}
+
+.masthead__group {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 1px 2px;
+  padding-inline-start: 0.65em;
+  border: 1px solid rgba($color-offwhite, 0.45);
+  border-radius: 0.5rem;
+  color: $color-offwhite;
+}
+
+.greedy-nav .masthead__segments {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  gap: 2px;
+
+  a {
+    margin: 0;
+    padding: 0.225em 0.65em;
+    text-align: center;
+  }
+}
+
+.greedy-nav .masthead__segments a,
+.greedy-nav .masthead__menu-item > a {
+  border-radius: 0.3rem;
+  background: rgba($color-offwhite, 0.1);
+
+  &::before {
+    content: none;
+  }
+
+  &:hover {
+    background: rgba($color-offwhite, 0.22);
+  }
+
+  &[aria-current="page"] {
+    background: $color-offwhite;
+    color: $color-blue;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+  }
+}
+
+.greedy-nav .hidden-links .masthead__group {
+  justify-content: space-between;
+  margin: 4px 12px;
 }
 
 .search__toggle {
@@ -930,6 +1050,33 @@ th {
 .page__hero--overlay {
   padding: 4em 0;
   margin-bottom: 1em;
+
+  .wrapper > p:has(> .btn + .btn) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+  }
+
+  .btn {
+    padding: 6px 16px;
+    border: 1px solid transparent;
+    background-color: $color-offer-orange;
+    color: #fff;
+    font: 500 .875rem/1.75 "Roboto", "Helvetica", "Arial", sans-serif;
+    letter-spacing: .02857em;
+    text-transform: uppercase;
+    text-shadow: none;
+    box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px rgba(0, 0, 0, .14), 0 1px 5px rgba(0, 0, 0, .12);
+
+    &:hover {
+      background-color: #b8441e;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #3d4144;
+      outline-offset: 3px;
+    }
+  }
 }
 
 .check-list {

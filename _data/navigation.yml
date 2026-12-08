@@ -1,28 +1,33 @@
 main:
-  - title: "C++ Tutorials"
-    url: /unreal-engine-cpp-tutorials
-    description: "Collection of my C++ Tutorials, Projects and Articles"
-  - title: "C++ Course"
-    url: /courses/unrealengine-cpp/
-    description: "Course: Professional Game Development in C++ and Unreal Engine 5"
-  - title: "Optimization Tutorials"
-    url: /unreal-engine-optimization-tutorials
-    description: "Collection of my Profiling & Optimization Tutorials, Projects and Articles"
-  - title: "Optimization Course"
-    url: /courses/unrealengine-optimization/
-    description: "Course: Complete Game Optimization for Unreal Engine 5"
-  - title: "For Teams"
-    url: /courses/studio-access
-    description: "Unreal Engine training for teams, with evaluation access, pilots and volume pricing"
-  - title: "Orion Sample Game"
-    url: /unreal-engine-sample-game-action-roguelike
+  - title: "Tutorials:"
+    children:
+      - title: "C++"
+        url: /unreal-engine-cpp-tutorials/
+        description: "Collection of my C++ Tutorials, Projects and Articles"
+      - title: "Optimization"
+        url: /unreal-engine-optimization-tutorials/
+        description: "Collection of my Profiling & Optimization Tutorials, Projects and Articles"
+  - title: "Courses:"
+    children:
+      - title: "C++"
+        url: /courses/unrealengine-cpp/
+        description: "Course: Professional Game Development in C++ and Unreal Engine 5"
+      - title: "Optimization"
+        url: /courses/unrealengine-optimization/
+        description: "Course: Complete Game Optimization for Unreal Engine 5"
+  - title: "Orion: C++ Sample Game"
+    url: /unreal-engine-sample-game-action-roguelike/
     description: "Co-op Action Roguelike Sample Game built in C++ & Unreal Engine 5"
-  - title: "Student Login"
-    url: "https://courses.tomlooman.com/sign_in"
-    description: "Login Portal for All Unreal Engine Courses"
+  - title: "Studio Training"
+    url: /courses/studio-access/
+    description: "Unreal Engine training for teams, with evaluation access, pilots and volume pricing"
   - title: "Contact"
     url: "/contact/"
     description: "Get in Touch"
+  - title: "Student Login"
+    url: "https://courses.tomlooman.com/sign_in"
+    external: true
+    description: "Login Portal for All Unreal Engine Courses"
   #- title: "Nuggets"
   #  url: "/nuggets/"
 

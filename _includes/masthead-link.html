@@ -1,0 +1,7 @@
+<a
+  href="{{ include.link.url | relative_url | escape }}"
+  {% if include.topic %} aria-label="{{ include.topic | escape }} {{ include.link.title | escape }}"{% endif %}
+  {% if include.link.url == page.url %} aria-current="page"{% endif %}
+  {% if include.link.description %} title="{{ include.link.description | escape }}"{% endif %}
+  {% if include.link.target %} target="{{ include.link.target | escape }}"{% endif %}
+>{{ include.link.title | escape }}{% if include.link.external %} <i class="fas fa-external-link-alt fa-xs" aria-hidden="true"></i><span class="visually-hidden"> (external site)</span>{% endif %}</a>
