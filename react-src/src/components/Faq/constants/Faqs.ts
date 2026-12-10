@@ -2,10 +2,6 @@ import { Faq } from "../models/Faq";
 
 const commonFaq: Faq[] = [
     {
-        question: "For how long will this course be updated and supported?",
-        answer: "The course will be updated to maintain compatibility with the latest engine versions. Q&A support is an ongoing part of the course, and there are no plans to discontinue it."
-    },
-    {
         question: "When does the course start and finish?",
         answer: "You can follow the entire course at your own pace."
     },
@@ -30,6 +26,10 @@ const commonFaq: Faq[] = [
 export const FAQs: { [key: number]: Faq[] } = {
     // C++ Course
     1: [
+        {
+            question: "For how long will this course be updated and supported?",
+            answer: "The course will be updated to maintain compatibility with the latest engine versions (up to UE 5.9). Q&A support is an ongoing part of the course, and there are no plans to discontinue this even after a UE6 release."
+        },
         ...commonFaq,
         {
             question: "Is multiplayer programming included in the C++ course?",
@@ -50,10 +50,14 @@ export const FAQs: { [key: number]: Faq[] } = {
     ],
     // Optimization Course
     2: [
+        {
+            question: "For how long will this course be updated and supported?",
+            answer: "The Optimization course is built for Unreal Engine 5 and will be compatible with UE6.0."
+        },
         ...commonFaq,
         {
             question: "Which version of Unreal Engine was this course created with?",
-            answer: "Lessons are recorded with a mix of engine versions. Starting at UE 5.4 up to UE 5.8. New content will always be recorded with the latest release. Information on older versions will remain available to maintain compatibility with projects that are running older versions."
+            answer: "Lessons are recorded with a variety of engine versions. Starting at UE 5.4 up to UE 5.8. New content will always be recorded with the latest release. Information on older versions will remain available to maintain compatibility with projects that are running older versions."
         },
         {
             question: "What does 'Early Access' mean for this course?",
