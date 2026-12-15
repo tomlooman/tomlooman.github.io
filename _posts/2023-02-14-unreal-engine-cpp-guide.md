@@ -625,7 +625,6 @@ Used to specify the location, rotation, and scale of things in the World. A line
 
 ### TArray, TMap, TSet
 
-Basically variations of lists of objects/values. Array is a simple list that you can add/remove items to and from. [TMaps](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TMap/index.html) are dictionaries, meaning they have Keys and Values (where the Key must always be unique) eg. `TMap<int32, Actor>` where a bunch of Actors are mapped to unique integers. And finally, [TSet](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TSet/index.html) which is an optimized (hashed) version of [TArray](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TArrays/index.html), requires items in the list to be unique. Can be great for certain performance scenarios, but typically you use `TArray`.
 Basically variations of lists of objects/values. Array is a simple list that you can add/remove items to and from. [TMaps](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TMap/index.html) are dictionaries, meaning they have Keys and Values (where the Key must always be unique) eg. `TMap<int32, AActor*>` maps each unique integer key to an Actor pointer. And finally, [TSet](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TSet/index.html) which is an optimized (hashed) version of [TArray](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TArrays/index.html), requires items in the list to be unique. Can be great for certain performance scenarios, but typically you use `TArray`.
 
 - [TArray in Unreal Engine](https://docs.unrealengine.com/latest/INT/Programming/UnrealArchitecture/TArrays/index.html).
@@ -750,7 +749,6 @@ Ari from Epic Games has a great video on the subject of [Modules in Unreal Engin
 
 Unreal Engine has a built-in [garbage collection](https://docs.unrealengine.com/4.27/en-US/ProgrammingAndScripting/ProgrammingWithCPP/UnrealArchitecture/Objects/Optimizations/#garbagecollection) that greatly reduces our need to manually manage object lifetime. You'll still need to take some steps to ensure this goes smoothly, but it's easier than you'd think. Garbage collection occurs every 60 seconds by default and will clean up all unreferenced objects.
 
-When calling `MyActor->DestroyActor()`, the Actor will be removed from the world and prepared to be cleared from memory. To properly manage 'reference counting' and memory you should add `UPROPERTY()` to pointers in your C++. I'll discuss that more in the section below.
 Calling `MyActor->Destroy()` marks the Actor for destruction. Garbage collection frees its memory later. To properly manage 'reference counting' and memory you should add `UPROPERTY()` to pointers in your C++. I'll discuss that more in the section below.
 
 It may take some time before GC kicks in and actually deletes the memory/object. You may run into this when using UMG and `GetAllWidgetsOfClass`. When removing a Widget from the Viewport, it will remain in memory and is still returned by that function until GC kicks in and has verified all references are cleared.
