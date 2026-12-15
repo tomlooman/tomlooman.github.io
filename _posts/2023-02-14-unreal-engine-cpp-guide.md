@@ -760,14 +760,12 @@ It's important to be mindful of how many objects you are creating and deleting a
 References to Actors (and ActorComponents) can be automatically _nulled_ after they get destroyed. For this to work you must mark the pointer with `UPROPERTY()` so it can be tracked properly.
 
 ```cpp
-// SInteractionComponent.h
+// RogueInteractionComponent.h (Project Orion)
 UPROPERTY()
 TObjectPtr<AActor> FocusedActor;
 ```
 
-"Destroyed actors don’t have references to them nulled until they’re actually garbage collected. That's what `IsValid(yourobject)` is used for checking." - [Ari Arnbjörnsson](https://www.notion.so/Soft-Weak-Pointers-2347eefb694b49fb8314fdd71ca83065)
-
-Keep in mind that `FocusedActor` can still point to a destroyed Actor until garbage collection runs. Use `IsValid(FocusedActor)` to check whether the Actor is still valid before accessing it.
+Keep in mind that an Actor pointer such as `FocusedActor` above can still point to a destroyed Actor until garbage collection runs. Use `IsValid(FocusedActor)` to check whether the Actor is still valid before accessing it.
 
 You can read more about [automatic updating of references](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-object-handling-in-unreal-engine#automaticupdatingofreferences) in the official documentation.
 
