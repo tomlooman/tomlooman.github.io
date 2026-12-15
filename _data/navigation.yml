@@ -1,18 +1,18 @@
 main:
-  - title: "Tutorials:"
+  - title: "C++"
     children:
-      - title: "C++"
+      - title: "Tutorials"
         url: /unreal-engine-cpp-tutorials/
         description: "Collection of my C++ Tutorials, Projects and Articles"
-      - title: "Optimization"
-        url: /unreal-engine-optimization-tutorials/
-        description: "Collection of my Profiling & Optimization Tutorials, Projects and Articles"
-  - title: "Courses:"
-    children:
-      - title: "C++"
+      - title: "Course"
         url: /courses/unrealengine-cpp/
         description: "Course: Professional Game Development in C++ and Unreal Engine 5"
-      - title: "Optimization"
+  - title: "Optimization"
+    children:
+      - title: "Tutorials"
+        url: /unreal-engine-optimization-tutorials/
+        description: "Collection of my Profiling & Optimization Tutorials, Projects and Articles"
+      - title: "Course"
         url: /courses/unrealengine-optimization/
         description: "Course: Complete Game Optimization for Unreal Engine 5"
   - title: "Orion: C++ Sample Game"
