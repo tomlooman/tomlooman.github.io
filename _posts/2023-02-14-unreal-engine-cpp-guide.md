@@ -19,7 +19,7 @@ Getting started with Unreal Engine C++ can be a bit of a struggle. The resources
 Throughout the article, I will be using code snippets from the open-source ["Project Orion" Sample Game](/unreal-engine-sample-game-action-roguelike).
 
 {: .notice--info }
-**Note**: This guide should help you understand the specifics of C++ within Unreal Engine. To have a starting point and reference guide while diving into the hands-on tutorials that demonstrate the practical use of C++ for your game. **This guide is extensive, don't forget to bookmark it!**
+**Note:** This guide should help you understand the specifics of C++ within Unreal Engine. Use it as a starting point and reference while working through the hands-on tutorials. **This guide is extensive, don't forget to bookmark it!**
 
 ## C++ vs. Blueprints
 
@@ -767,10 +767,9 @@ TObjectPtr<AActor> FocusedActor;
 
 "Destroyed actors don’t have references to them nulled until they’re actually garbage collected. That's what `IsValid(yourobject)` is used for checking." - [Ari Arnbjörnsson](https://www.notion.so/Soft-Weak-Pointers-2347eefb694b49fb8314fdd71ca83065)
 
-You can read more about [automatic updating of references](https://docs.unrealengine.com/5.1/en-US/unreal-object-handling-in-unreal-engine/#automaticupdatingofreferences) on the official docs. The thing to keep in mind is that it only works for Actor and ActorComponent derived classes. In UE5 the behavior for automatically clearing RawPtrs / ObjectPtrs will change.
+Keep in mind that `FocusedActor` can still point to a destroyed Actor until garbage collection runs. Use `IsValid(FocusedActor)` to check whether the Actor is still valid before accessing it.
 
-{: .notice--info }
-__"This will be changing a bit in UE5. The GC will no longer clear `UPROPERTY` + `RawPtr`/`TObjectPtr` references (even for Actors) but instead mark them as garbage (`MarkAsGarbage()`) and not GC them. The only way to clear the memory will be to null the reference or use weak pointers."__ - [Ari Arnbjörnsson](https://twitter.com/flassari/status/1528668001901617152).
+You can read more about [automatic updating of references](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-object-handling-in-unreal-engine#automaticupdatingofreferences) in the official documentation.
 
 ## TWeakObjectPtr\<T\>
 
