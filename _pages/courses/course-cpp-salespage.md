@@ -1,6 +1,6 @@
 ---
 layout: salespage
-show_multiplayer_addon: true
+show_multiplayer_addon: false
 title: "Professional Game Development in C++ and Unreal Engine 5"
 permalink: /courses/unrealengine-cpp/
 coverImage: "Thumb_Course_CPP_HeroVariant_2_UE5_900.jpg"
@@ -13,6 +13,8 @@ header:
       url: "/courses/unrealengine-cpp/#pricing-options"
     - label: "View Curriculum"
       url: "/courses/unrealengine-cpp/#curriculum"
+    - label: "Studio Training"
+      url: "/courses/studio-access/"
   overlay_filter: 0.3
 tagline: "Master Unreal Engine C++ with a learning path trusted by industry professionals, from Indies to AAA studios."
 redirect_from:

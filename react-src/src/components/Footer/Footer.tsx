@@ -25,7 +25,7 @@ const Footer = () => {
 
     const links: FooterLink[] = [
         { label: "Student Login", url: "https://courses.tomlooman.com/sign_in" },
-        { label: "Courses for Teams", url: "/courses/studio-access" },
+        { label: "Studio Unreal Training", url: "/courses/studio-access" },
         { label: "GitHub Projects", url: "https://github.com/tomlooman/" },
         { label: "Contact", url: "/contact" },
         { label: "Terms of Use", url: "https://courses.tomlooman.com/p/terms" },

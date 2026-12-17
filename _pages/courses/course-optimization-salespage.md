@@ -12,6 +12,8 @@ header:
       url: "/courses/unrealengine-optimization/#pricing-options"
     - label: "View Curriculum"
       url: "/courses/unrealengine-optimization/#curriculum-overview"
+    - label: "Studio Training"
+      url: "/courses/studio-access/"
   overlay_filter: 0.3
 tagline: "Learn how to find performance bottlenecks, understand what causes them, and optimize Unreal Engine games with confidence."
 redirect_from:
@@ -147,9 +149,9 @@ The course is available in **Early Access** and already contains a substantial c
 
 {% include bio.html %}
 
-<a name="pricing-options"></a>
-
 {%  include inline-sales-banner.html %}
+
+<a name="pricing-options"></a>
 
 {: .text-center}
 
