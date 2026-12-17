@@ -92,6 +92,11 @@ defaults:
     values:
       layout: single
       css: main
+  - scope:
+      path: ""
+    values:
+      layout: single
+      css: main
   # _posts
   - scope:
       path: "_posts"

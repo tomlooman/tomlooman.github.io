@@ -45,6 +45,9 @@ layout: default
           {% if page.ue_updated_version %}
             &middot; Updated for <strong>Unreal Engine {{ page.ue_updated_version | escape }}</strong>
           {% endif %}
+          {% if page.ue_available_since and page.ue_available_since != empty %}
+            &middot; Available since <strong>Unreal Engine {{ page.ue_available_since | escape }}</strong>
+          {% endif %}
           {% if page.last_modified_at %}
             {% assign date_format = site.date_format | default: "%B %-d, %Y" %}
             &middot; Last updated: <time class="dt-updated" datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: date_format }}</time>
