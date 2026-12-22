@@ -46,6 +46,8 @@ The TimelineComponent is a pretty cool implementation with a unique Blueprint No
 
 The TimelineComponent also doesn't support any math-based animations (easing functions) which we could easily add to our own animation system.
 
+{% include inline-newsletter.html %}
+
 ## Writing our Animation Subsystem
 
 Luckily, it is pretty straightforward to create a simple C++ animation system in a Subsystem in Unreal Engine. You could expand the provided sample to include additional easing functions and other math based animations such as spring damping, etc.

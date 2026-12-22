@@ -2,6 +2,7 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import ListItem from './src/components/ListItem';
 import EmailSignUp from './src/components/EmailSignUp';
+import SingleInputForm from './src/components/Forms/SigleInputForm';
 import CoursesMainIntroduction from './src/components/CoursesMainIntroduction';
 import Reviews from './src/components/Reviews';
 import Pricing from './src/components/Pricing';
@@ -25,6 +26,10 @@ const emailSighUp = document.getElementById('email-sign-up');
 if (emailSighUp) {
   createRoot(emailSighUp).render(<EmailSignUp />);
 }
+
+document.querySelectorAll('[data-newsletter-placement]').forEach(form => {
+  createRoot(form).render(<SingleInputForm placement={form.dataset.newsletterPlacement} placeholder="Enter your email address" />);
+});
 
 const coursesMainIntroduction = document.getElementById('courses-main-introduction');
 if (coursesMainIntroduction) {

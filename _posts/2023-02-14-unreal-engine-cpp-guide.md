@@ -147,6 +147,8 @@ UNiagaraFunctionLibrary::SpawnSystemAttached(CastingEffect, Character->GetMesh()
 
 **Note:** In this example, we didn't check whether `CastingEffect` is a `nullptr` before attempting to use it, the `SpawnSystemAttached` function already handles that and won't crash if it wasn't assigned a valid particle system.
 
+{% include inline-newsletter.html %}
+
 ## Period '.' and Arrow operator '->' (Accessing Variables/Functions)
 
 Used to **access Variables or call Functions** of objects. You can type in the period '.' and it automatically converts to '->' in source editors like Visual Studio when used on a pointer. While they are similar in use, the '.' is used on Value-types such as _structs_ (like `FVector`, `FRotator`, and `FHitResult`) and '->' is generally used on _classes_ that you access using _Pointers_, like Actor, GameMode, NiagaraSystem, etc.

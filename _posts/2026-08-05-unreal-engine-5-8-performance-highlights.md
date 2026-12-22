@@ -69,6 +69,8 @@ More compact log formatting option for **ProfileGPU**.
 - Added `stat thermals` command to display the thermal state of the device. Currently only available on Android/iOS. (Exposed CPUTemp and ThermalStatus CSV metrics to other platforms than Android)
 - Asset Size Map: Added support for displaying external packages (editor) and generated packages (cook).
 
+{% include inline-newsletter.html %}
+
 ## Lumen
 
 Lumen gets a lot of improvements this release. The most important being **Lumen Lite** which is enabled on "Medium" Scalability for Global Illumination. Standard Lumen is also receiving many improvements including better disocclusion, denoising and quality during motion. Less memory usage, fewer shader permutations. Too many to copy over, so look for the [Lumen section](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-8-release-notes#lumen) in the full release notes if you want to read the rest. Below are some highlights that are relevant for most people to know.

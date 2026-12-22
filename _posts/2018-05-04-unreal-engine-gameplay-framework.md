@@ -78,6 +78,8 @@ The Actor class contains a LOT of functionality and variables. It's the cornerst
 
 - [Actor Lifecycle](https://docs.unrealengine.com/en-us/Programming/UnrealArchitecture/Actors/ActorLifecycle)
 
+{% include inline-newsletter.html %}
+
 ## ActorComponent
 
 Components live inside of Actors, common components include StaticMeshComponent, CharacterMovementComponent, CameraComponent, and SphereComponent. These components each handle one particular task like movement, physics interaction (eg. a collision volume to purely check for overlapping Actors) or to visually display something in the world like a player mesh.

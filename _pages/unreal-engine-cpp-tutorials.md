@@ -4,6 +4,7 @@ date: 2017-12-08
 layout: single
 last_modified_at: 26-11-2026
 permalink: /unreal-engine-cpp-tutorials/
+newsletter: cpp
 coverImage: "Thumb_Blog_Hero_2026_900.jpg"
 redirects_from:
     - /ue4-cpp-tutorials/
@@ -23,7 +24,7 @@ Start with my long form [Complete Guide to Unreal Engine C++](/unreal-engine-cpp
 The Co-op Action Roguelike Sample Game (Codenamed "Project Orion") is **open-source on GitHub and the most advanced and complete sample project I have built for Unreal Engine** over the years. It comes with a large number of features you need to build games including a framework with a custom Ability System, enemy AI, full multiplayer support and a range of optimization tricks. You can find the [full breakdown on the new Orion Sample Game project page](/unreal-engine-sample-game-action-roguelike) along with the full source code.
 
 {: .notice--info }
-This project is what you build in the **Professional Game Development in C++ and Unreal Engine 5** Course (minus some of the later additions and experiments found on the Main Branch in GitHub). If you want to learn exactly how to build this, the reasoning behind every line of code, and tons more tips and tricks we cover along the way, check out my **[Unreal Engine C++ course](https://tomlooman.com/courses/unrealengine-cpp/)**!
+This project is what you build in the **[Professional Game Development in C++ and Unreal Engine 5](https://tomlooman.com/courses/unrealengine-cpp/)** Course (minus some of the later additions and experiments found on the Main Branch in GitHub). If you want to learn how to code in C++, architecture game frameworks and the reasoning behind every line of code, and tons more tips and tricks we cover along the way, then have a look at the course page!
 
 [![](/assets/images/CourseCPP_HeroBanner_2.jpg)](/unreal-engine-sample-game-action-roguelike)
 *Left: Combat with Enemy AI, Buffs, Abilities, and multiplayer support. Right: Blackhole Ability sucking up the environment.*
@@ -35,6 +36,8 @@ Essential knowledge for Unreal Engine is the built-in [Gameplay Framework](/unre
 ## Unreal Engine Bookmarks Collection
 
 For much more C++ content created by others in the community, check out my [Unreal Engine Bookmarks](/unreal-engine-bookmarks) page.
+
+{% include inline-newsletter.html %}
 
 ## Latest C++ Content
 

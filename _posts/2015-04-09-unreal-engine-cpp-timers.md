@@ -66,6 +66,8 @@ GetWorld()->GetTimerManager().SetTimer(TimerHandle_AttackDelay, Delegate, Attack
 void AttackDelay_Elapsed(ACharacter* InstigatorCharacter);
 ```
 
+{% include inline-newsletter.html %}
+
 ## Clearing Timer(s)
 
 When destroying or deactivating objects, make sure you clear any active timers. There are two ways of dealing with timer removal. You don't need to do this for timers that have elapsed and aren't looping.

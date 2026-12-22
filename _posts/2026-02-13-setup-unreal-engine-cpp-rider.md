@@ -61,6 +61,8 @@ Go to "Individual Components" tab in the Visual Studio Installer and select the 
 
 The above versions are for **UE 5.8**, if you are using a different version check the [version compatibility list](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine) on the official docs. 
 
+{% include inline-newsletter.html %}
+
 ## Creating a C++ Unreal Engine Project
 
 If you do not have an Unreal Engine C++ project yet, you can create one via the **Unreal Project Browser**. A blank C++ project is enough to validate your installation.

@@ -53,6 +53,8 @@ It may be confusing that there are multiple tagging systems in Unreal. The basic
 ![](/assets/images/gameplaytags_findreference.jpg)
 *GameplayTags can be tracked in the Reference Viewer*
 
+{% include inline-newsletter.html %}
+
 ## Some practical use-cases
 
 One way to think about tags is having a big library of booleans. You can easily decorate your actors (and most other types of content for that matter) with a wide range of these 'bools' for the rest of your game code to read and react to. A major benefit of using an ActorComponent to hold these tags is that you don't need to cast to specific Actor classes as you would with regular bool variables. It's far more dynamic than if you had to compile 100s of bools into your classes too.

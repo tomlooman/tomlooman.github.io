@@ -3,6 +3,7 @@ title: "Unreal Engine Learning Resources"
 date: 2020-07-28
 last_modified_at: 21-10-2026
 permalink: /unreal-engine-bookmarks/
+newsletter: general
 coverImage: "epicparty_dannyoakes_01.jpg"
 layout: resourcecollection
 redirect_from:
@@ -47,6 +48,8 @@ Check out the [Game Development Resource](/game-development-resources) Page!
 - [Blueprints vs. C++: How They Fit Together and Why You Should Use Both](https://www.youtube.com/watch?v=VMZftEVDuCE)  
    Finally a good look at comparing Blueprint and C++ and how they work together.
    
+
+{% include inline-newsletter.html %}
 
 ## Gameplay Framework
 

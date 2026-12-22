@@ -123,6 +123,8 @@ It may prove valuable to run some commands during a profiling session to see how
 - Use only necessary Trace Channels for lower overhead
 - Add custom Bookmarks for gameplay context
 
+{% include inline-newsletter.html %}
+
 ## Memreport -full
 
 `memreport -full` provides a great insight into your memory usage and whether assets are loaded unintentionally. Drilling down into a specific asset type with `obj list class=` will provide further details on the most expensive assets. You can use this information to know which assets to optimize and review whether they should be in memory at this point at all.

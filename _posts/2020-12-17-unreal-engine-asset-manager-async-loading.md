@@ -66,6 +66,8 @@ Another example of a Primary Asset is a Weapon DataAsset that holds variables an
 
 If you are looking for a hands-on look, I recommend checking out my [**Project Orion Sample Game** on GitHub](https://github.com/tomlooman/ActionRoguelike). It contains some **async loading** examples using **Asset Manager**.
 
+{% include inline-newsletter.html %}
+
 ## Primary Assets
 
 The Asset Manager in Unreal Engine works through Primary Assets that it loads and unloads per our request. It's similar to soft references in that regard except we use `FPrimaryAssetId` (a struct with Type and Name) to point to specific assets we wish to load.

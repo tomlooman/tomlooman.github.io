@@ -116,6 +116,8 @@ AWSShipModule* AWSShip::GetModuleByClass(TSubclassOf<AWSShipModule> ModuleClass)
 
 In the next section we'll go into how these stats can be displayed on-screen using the above two examples.
 
+{% include inline-newsletter.html %}
+
 ## Showing metrics in-game (Stat Commands)
 
 Toggling of these stats can be done per StatGroup and multiple can be on screen at once. To show a stat you open the console window (`~` Tilde) and type `stat YourStatGroup`. For example, `stat game` or `stat scenerendering`.

@@ -5,7 +5,7 @@ import { useTheme, useMediaQuery } from '@mui/material';
 import style from "./SingleInputForm.module.scss";
 
 interface SingleInputFormProps {
-    placement: "homepage" | "footer";
+    placement: "homepage" | "footer" | "inline" | "article-end";
     placeholder?: string;
     inputLabelProps?: any;
     inputProps?: any;
@@ -34,7 +34,7 @@ const SingleInputForm: React.FC<SingleInputFormProps> = ({
 }) => {
     const orange = "#f26535";
     const formId = `newsletter-${placement}`;
-    const submitText = "Sign me up";
+    const submitText = "Subscribe";
     const [value, setValue] = useState("");
     const [status, setStatus] = useState<"idle" | "loading" | "accepted" | "error">("idle");
     const loading = status === "loading";

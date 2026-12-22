@@ -1,6 +1,7 @@
 ---
 title: "Unreal Engine Naming Convention Guide"
 permalink: /unreal-engine-naming-convention-guide/
+newsletter: cpp
 date: 2014-04-03
 ue_version: "4"
 ue_updated_version: "5.0"
@@ -90,6 +91,8 @@ When testing out local assets that are not ready to be used by other members of 
 | ../Actions | Example of Actions, similar to GAS Abilities. |
 | ../Expeditions | Example of a major feature that deserves its own top-level folder. Mainly holds Blueprints. |
 |  |  |
+
+{% include inline-newsletter.html %}
 
 ## Asset Naming
 

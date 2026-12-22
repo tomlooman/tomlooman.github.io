@@ -1,0 +1,29 @@
+{% assign newsletter_topic = page.newsletter %}
+{% unless newsletter_topic %}
+  {% if page.categories contains "C++ Programming" %}
+    {% assign newsletter_topic = "cpp" %}
+  {% elsif page.categories contains "Performance & Optimization" %}
+    {% assign newsletter_topic = "performance" %}
+  {% endif %}
+{% endunless %}
+
+<div class="notice--info inline-newsletter">
+  {% if newsletter_topic == "cpp" %}
+    <h2>Want more Unreal Engine C++ examples?</h2>
+    I regularly share practical C++ techniques, code examples from Project Orion, and lessons learned building gameplay systems in Unreal Engine.
+  {% elsif newsletter_topic == "performance" %}
+    <h2>Get the next Unreal Engine Performance Highlights in your inbox.</h2> 
+    I go through the release notes to find the performance changes worth knowing, explain what they mean for your game, and highlight optimizations you might otherwise miss.
+  {% else %}
+    <h2>Join my Newsletter</h2>
+    Learn the Unreal Engine techniques used by AAA studios and experienced indie developers.
+  {% endif %}
+  <div data-newsletter-placement="{{ include.placement | default: 'inline' }}"><a href="https://tomlooman.kit.com/">Subscribe</a></div>
+  {% if newsletter_topic == "cpp" %}
+    <em>Join 8000+ developers receiving my latest articles.</em>
+  {% elsif newsletter_topic == "performance" %}
+    <em>Join 8000+ developers receiving my latest articles and optimization tips.</em>
+  {% else %}
+    <em>Join 8000+ developers receiving my latest articles and optimization tips.</em>
+  {% endif %}
+</div>

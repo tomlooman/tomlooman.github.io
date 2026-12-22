@@ -54,6 +54,8 @@ This primarily added the following features:
 
 Again Epic demo'd this during [The Witcher 4 talk here](https://youtu.be/ji0Hfiswcjo?si=4TYyZ4ZbUXO70FVl&t=1371).
 
+{% include inline-newsletter.html %}
+
 ## Lumen
 
 Lumen Continues to move toward a single rendering path with HWRT (Hardware raytracing) at 60hz. Epic already deprecated the SWRT detail tracing in 5.6 and continues their efforts on the HWRT side. The good thing about this is a unified lighting solution that we can work against rather than having to pick one and hoping for the best or spending the extra time supporting both. Their continued performance improvements to Lumen Hardware Raytracing (HWRT) should allow higher quality and more stable lighting that no longer relies on any simplified Distance Field representations

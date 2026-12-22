@@ -42,6 +42,8 @@ To kick off I'm starting with some lesser known changes which include some aweso
 
 - Add a new **Tick Batching system** for actors and components which can be enabled by setting the `tick.AllowBatchedTicks` cvar. When enabled, this will group together the execution of similar actor and component ticks which improves game thread performance by **reducing the TaskGraph overhead**. Also added options like ForEachNestedTick to TickFunction to better support manual tick batching (which can be faster than the new automated batching)
 
+{% include inline-newsletter.html %}
+
 ## Rendering
 
 - **Input latency stat computation** enabled for DX11/DX12 using IDXGISwapChain::GetFrameStatistics and correlate the input reading timestamp to when the frame is handed to the display

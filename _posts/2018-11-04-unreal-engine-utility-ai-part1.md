@@ -30,6 +30,8 @@ The core of the system is elegantly simple. You give an AI agent a set of possib
 
 Tasks can be given priority weights so that an agent is more likely to flee from an incoming grenade rather than hunt for food. While both may have a base weight of nearly 1.0 as this agent may be starving of hunger, fleeing the grenade is still the more immediate threat.
 
+{% include inline-newsletter.html %}
+
 ## Why not Unreal Engine's Behavior Tree?
 
 As mentioned in the intro we had some issues with using Behavior Trees once the number of available tasks per Agent increased. Every new task could influence the other parts of the tree without this clearly showing up until you ran the tree through some actual playing. It requires a certain way of thinking to create effective trees and allow for easy extension which can be hard to get into. We also found it can be difficult to get back into a tree you haven't touched in a while.

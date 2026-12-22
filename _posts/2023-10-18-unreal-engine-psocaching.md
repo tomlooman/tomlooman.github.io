@@ -76,6 +76,8 @@ _"There is an option to skip the draw at command list building as well (`r.SkipD
 
 Make sure you [read the documentation](https://docs.unrealengine.com/en-US/pso-precaching-for-unreal-engine/) as this does a good job of covering a lot of concepts new with PSO Precaching.
 
+{% include inline-newsletter.html %}
+
 ## Optional: Get a baseline Insights trace
 
 It's good practice to have a baseline when doing performance testing or other forms of optimization.

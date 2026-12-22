@@ -42,6 +42,8 @@ There is a way to optimize the technique, by using the fairly recently added [pr
 
 This optimization eliminates some of the cost, but still I wasn't happy about having a unique render target created for each character (which can really add up if you're making a horde shooter for example) and using the costly DrawMaterialToRenderTarget operation on every hit. I measured performance hits of 1.6-4.5ms on my GTX 850M (Notebook), which is huge, especially when it's not in your control how many might happen in a single frame. Remember that this effect is purely a cosmetic gimmick and shouldn't be a major cost in our rendering budget.
 
+{% include inline-newsletter.html %}
+
 ### Finding an alternative
 
 So I ditched render targets entirely to try out using just SphereMasks to do the effect. This puts a limit on the number of hits, since with each sphere mask you add, you add to the constant cost of the shader. There are some optimizations to be made here, like using branching to cut out the sphere mask cost if the shader has received no hits yet or swapping out the shader until one hit is received. For now this is not necessary as the shader is still well within our budget. Anything between 3-5 hits should be fine as any additional hits would surely already have killed the enemy in the first place (unless you're talking about some kind of boss character). Regardless, this was just a stepping stone to have a starting point.

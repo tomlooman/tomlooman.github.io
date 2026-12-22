@@ -51,6 +51,8 @@ Combining both techniques results in the post effect below:
 
 I skipped over most of the implementation details - if you have any questions feel free to ask them in the comment section below! I've made this effect available for download, feel free to modify and use this in your game. _(Check the next paragraph for a much more detailed and advanced version of this effect!)_
 
+{% include inline-newsletter.html %}
+
 ## Multi-Color Outline Effect
 
 A few engine versions ago **Stencil Index buffer** was added alongside Custom Depth. This enables us to create multi-colored outlines among many other cool new tricks! **[Click here](/unreal-engine-outline-multi-color-post-process)** to read about this new effect and how to use it.

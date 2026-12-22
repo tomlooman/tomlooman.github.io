@@ -4,6 +4,7 @@ date: 2026-02-27
 last_modified_at: 2026-09-08
 layout: single
 permalink: /unreal-engine-sample-game-action-roguelike/
+newsletter: cpp
 coverImage: "Thumb_Blog_Hero_2026_900.jpg"
 excerpt: "The co-op Action Roguelike sample game is built in Unreal Engine 5 with C++ and is my most complete and advanced sample game available."
 tagline: "Explore a comprehensive C++ sample game packed with gameplay systems, multiplayer support, and practical programming concepts."
@@ -66,6 +67,8 @@ ActionEffects also often referred to as Buffs/Debuffs are temporary effects on g
 ### Attributes
 
 Attributes represent all sorts of values for the gameplay actors such as health, stamina, movement speed and can be modified through Actions and ActionEffects. They contain Base and Modifier values where Base is the permanent value such as changes to the maximum health when leveling up and Modifier is where you applied temporary changes such as those received from buffs/debuffs.
+
+{% include inline-newsletter.html %}
 
 ## Enemy AI (Behavior Trees)
 

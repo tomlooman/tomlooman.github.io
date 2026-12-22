@@ -1,6 +1,7 @@
 ---
 title: "Game Development Learning Resources"
 permalink: /game-development-bookmarks/
+newsletter: general
 date: 2021-01-31
 last_modified_at: 16-02-2026
 layout: resourcecollection
@@ -36,6 +37,8 @@ Check out the [Unreal Engine Bookmarks](/unreal-engine-bookmarks) page!
     Breaking down the elements of enemy attacks telegraphing and case studies.
 - [Approaches to designing projectiles for players and AI - Chris Proctor | Bungie](https://youtu.be/g1vwKC_cYmw?si=TaPweO_4Z9WGs6YJ)  
     Deep dive talk in the projectiles of Destiny.
+
+{% include inline-newsletter.html %}
 
 ## Programming
 

@@ -118,6 +118,8 @@ void ARogueGameModeBase::WriteSaveGame()
 }
 ```
 
+{% include inline-newsletter.html %}
+
 ### Treasure Chest Example
 
 _Now it's time to prepare our Actors to be serialized..._

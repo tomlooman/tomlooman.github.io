@@ -51,6 +51,8 @@ Using simple outline implementations you might run into issues where tightly fit
 
 Depending on your specific outline implementation you may need additional filtering. Mainly when dealing with multiple semi-translucent outlines that may negatively affect overall Alpha.
 
+{% include inline-newsletter.html %}
+
 ## Performance
 
 There is a trade-off in performance by using this implementation over the more traditional post-processing based outlines. You **add more draw-calls** (for the translucent cubes) but **save a large amount of fill-rate**. Where the post-processing has a cost based on screen resolution. Instead, the per-object approach is a variable cost based on the number of outlined objects currently on-screen and how much screen-space they take.

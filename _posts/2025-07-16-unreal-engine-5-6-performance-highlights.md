@@ -82,6 +82,8 @@ The overall biggest highlights of this release are continued improvements to Unr
 - See all the entries and associated budgets per TagSet, anything out of budget is clearly indicated.
 - A/B comparison of memory usage from one frame to another.
 
+{% include inline-newsletter.html %}
+
 ## **GPU Profiler 2.0**
 
 ![Unreal Insights Timing View showing GPU frames and CPU thread tracks with nested rendering events.](/assets/images/ue56_insightsgpu.jpg)

@@ -85,7 +85,7 @@ html {
 /* when loading urls with an anchor included, offset for sticky menu */
 :target { scroll-margin-top: 80px; }
 
-a {
+a, .notice--info a {
   color: $color-orange;
 }
 
@@ -94,7 +94,11 @@ a, .masthead__group > span {
   font-family: $typeface-heading;
 }
 
-a:hover {
+.notice--info a:visited {
+  color: $link-color-visited;
+}
+
+a:hover, .notice--info a:hover {
   color: $color-blue;
 }
 
@@ -174,14 +178,33 @@ h3, h4 {
 .notice--info {
   background-color: $color-blue-tint;
   border: 1px solid $color-blue-accent;
-  color: $color-blue;
+}
 
-  a {
-    color: $color-blue-accent;
+.inline-newsletter {
+  background: mix(#fff, $color-orange, 88%) url('../images/banner_full_gray.svg#arrows') 96% center / auto 100% no-repeat;
+  border-color: $color-orange;
+  padding: 1.25em 30% 1.25em 1.25em;
 
-    &:hover {
-      color: $color-blue;
-    }
+  > h2 {
+    margin-top: 0;
+  }
+
+  > div {
+    margin: 1em 0 .5em;
+  }
+
+  form {
+    display: flex;
+    margin: 0;
+    width: 100%;
+  }
+
+  .MuiTextField-root {
+    flex: 1;
+  }
+
+  @media (max-width: 640px) {
+    padding-right: 1.25em;
   }
 }
 
@@ -305,7 +328,6 @@ div.highlighter-rouge, figure.highlight {
 }
 
 .toc .toc__menu a {
-  color: $color-blue;
   background-color: transparent;
 }
 
