@@ -168,7 +168,7 @@ Contact Shadows add shadows for little details on bigger geometry such as the la
 
 As I stated at the start, I recommend at least one full sitting of the entire Masterclass video by Jerome. It has many more interesting bits of information, but not all belong in this excerpt as I am keeping this specific to light baking, stats and numbers for future reference. For example, the full talk has more information on the available features like Portals, Cascaded Shadow Maps, etc., this knowledge does not need to be refreshed as there are no numbers involved.
 
-**Hope you found this useful! As always you can follow me on** [**Twitter**](https://twitter.com/t_looman) **or subscribe to the blog for future updates!**
+**Hope you found this useful!**
 
 #### Further Reading
 

@@ -845,8 +845,6 @@ I hope this article provided you with some new insight into C++ and how it's use
 {: .notice--info }
 **Why stop here? Dive deeper into the world of C++ and Unreal Engine with [my industry proven course](https://tomlooman.com/courses/unrealengine-cpp/)!** Used by thousands of Indie & AAA developers around the world!
 
-As always, [follow me on Twitter/X](https://twitter.com/t_looman) for more Unreal Engine insights!
-
 ## References & Further Reading
 
 - [More C++ Tutorials](/unreal-engine-cpp-tutorials/)

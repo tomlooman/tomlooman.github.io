@@ -96,7 +96,7 @@ Since then I moved over to embedding the scoring functions in the AI tasks thems
 
 AI is somewhat on the back-burner for my project as it's working as intended. Providing decent gameplay challenges for the player as-is. I do eventually require 3D Pathfinding & Spatial Reasoning. I intend to completely replace all aspects of Unreal's AI Module eventually (including navigation mesh).
 
-You can [follow me on Twitter](https://twitter.com/t_looman) or check out some of my other articles below.
+You can check out some of my other articles below.
 
 ## References
 

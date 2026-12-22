@@ -164,5 +164,3 @@ This new addition can be quite nice to easily set defaults in your project setti
 ## Closing
 
 You now know how to create additional Project Settings, you may continue exploring Developer Settings and other C++ systems in the [Action Roguelike project on GitHub](https://github.com/tomlooman/ActionRoguelike). Look for classes `RogueDeveloperSettings.h` and `RogueDeveloperLocalSettings.h` on how this can be used in your project.
-
-To be notified of more articles like this one, subscribe to the newsletter below.

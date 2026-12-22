@@ -273,8 +273,6 @@ This project is part of my **[Unreal Engine C++ Course](https://tomlooman.com/co
 
 I hope this intro helped you understand how GameplayTags may be used in your project and will trigger you to continue researching and experimenting. Sometimes you just need to be made aware something exists as you won't go looking for it yourself.
 
-As always don't forget to follow me on [Twitter](https://twitter.com/t_looman) or subscribe to the mailing list!
-
 ## References
 
 - [Using GameplayTags to Label and Organize Content (Official Blog)](https://www.unrealengine.com/en-US/tech-blog/using-gameplay-tags-to-label-and-organize-your-content-in-ue4)

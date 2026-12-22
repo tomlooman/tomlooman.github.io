@@ -443,8 +443,6 @@ It's a great idea to include a version number in your save file as a sort of hea
 
 That's all for the basics of your SaveGame system! This can be molded in all directions to fit your needs, and there is certainly a lot that can be added. I recommend checking out the additional resources below for more information on the subject.
 
-Also, don't forget to sign up for **my newsletter below** for any new content I post! And **[follow me on Twitter](https://twitter.com/t_looman)!**
-
 ## References & Further Reading
 
 - [**Serialization Best Practices and Techniques - UnrealFest '23**](https://dev.epicgames.com/community/learning/talks-and-demos/4ORW/unreal-engine-serialization-best-practices-and-techniques)

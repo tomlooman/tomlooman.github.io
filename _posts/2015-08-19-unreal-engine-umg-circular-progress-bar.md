@@ -39,5 +39,3 @@ You don't have to implement the material exactly like I did for Switch, the only
 ![](/assets/images/circularprogress_umgoverview.jpg)
 
 [Get Free Access](https://courses.tomlooman.com/p/unreal-materials-bundle) to this and the full Materials Bundle.
-
-**Follow me on** [**Twitter @t\_looman**](https://twitter.com/t_looman) **for Unreal Engine tutorials and samples!**

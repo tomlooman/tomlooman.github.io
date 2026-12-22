@@ -85,8 +85,6 @@ We take a look at the process of auditing lights & shadows in Unreal Engine 5 us
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/1uFR9lXrpyQ?si=ipdQp0AvfBa4lODi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Want More?
-
-I regularly share new Unreal Engine performance and optimization tips, techniques, and lessons **through my newsletter. Subscribe below** if you'd like to keep learning.
+## Want Even More?
 
 And if you're looking for a more structured deep dive, take a look at my [Complete Game Optimization for Unreal Engine 5](/courses/unrealengine-optimization/) course. It covers the complete optimization process, from profiling and finding bottlenecks to optimizing GPU, CPU, memory, and more.

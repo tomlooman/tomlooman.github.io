@@ -157,7 +157,7 @@ If you're following along, make sure the Actor has the SActorWidgetComponent ins
 
 That's it! This quick little trick should make it a lot easier to display in-world information on Actors. Both a quick and easy Blueprint implementation and a C++ alternative to 'bake this down' if your project so desires.
 
-As always, you can [follow me on Twitter](https://twitter.com/t_looman) and if you have questions or comments you can leave them below!
+As always, if you have questions or comments you can leave them below!
 
 ## References
 

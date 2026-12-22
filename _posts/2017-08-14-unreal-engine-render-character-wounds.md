@@ -74,7 +74,7 @@ There is a lot of room for visual improvement, but the basic technique is solid.
 
 This technique has a much more consistent cost compared to the original, with some restrictions on amount of hits to register. We don't need a render target per enemy and don't have spiky cost as we only set a few material parameters to drive this effect. Using render targets is still a viable approach, and if the run-time cost isn't an issue then it's a great way to dynamically change your character state during gameplay in extreme ways. I feel like there is a lot more to talk about, like exit wounds, mesh deforming etc! But perhaps we'll get to that another time...
 
-I hope you found this post insightful! Leave a comment below with any questions or [follow me on Twitter](https://twitter.com/t_looman)!
+I hope you found this post insightful! Leave a comment below with any questions!
 
 #### References
 

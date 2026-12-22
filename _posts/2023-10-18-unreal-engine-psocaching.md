@@ -339,8 +339,6 @@ This article aims to fill some of the knowledge gaps left by the docs and releas
 
 _All feedback on this post is most welcome! I'm sure I've still missed something or might confuse people with certain steps. I want this article to save the time I had to spend figuring this all out._ _(Thankfully 5.3 added more info to help get us started!)_
 
-**Follow me on [Twitter](https://twitter.com/t_looman) and subscribe below for new content!**
-
 ## References
 
 - [PSO Precaching](https://docs.unrealengine.com/en-US/pso-precaching-for-unreal-engine/)

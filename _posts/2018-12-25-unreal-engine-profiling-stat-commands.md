@@ -201,7 +201,7 @@ bool URogueActionComponent::StartActionByName(AActor* Instigator, FName ActionNa
 
 (Cycle) Counters for both Unreal Insights and the Stats System are incredibly useful if used pragmatically and provide a quick insight in your game's performance. Make sure you add stats conservatively, as they are only valuable if you get actionable statistics to potentially optimize. They add a small performance overhead themselves (in non-shipping builds only) and any stat that is useless just adds to your code base and pollutes your stats view.
 
-**You might be interested in my** [**other C++ Content**](/unreal-engine-cpp-tutorials) or [**follow me on Twitter!**](https://twitter.com/t_looman)
+**You might be interested in my** [**other C++ Content**](/unreal-engine-cpp-tutorials).
 
 ## References
 

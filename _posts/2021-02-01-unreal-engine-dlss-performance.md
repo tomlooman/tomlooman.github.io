@@ -147,8 +147,6 @@ Throughout my experiments, I've been super impressed with the results of DLSS 2.
 
 The image quality remains high and sometimes even manages to be crisper than TAA. There are some artifacts I ran into, that were overall small compared to the large performance gains we saw across the board. I'd love to test this on a 4K Display which is where the tech can shine even more.
 
-If you want to see more, [follow me on Twitter](https://twitter.com/t_looman) and **Subscribe below** to receive new articles straight to your inbox!
-
 ## References
 
 - [Nvidia RTX/DLSS Unreal Engine Branches](https://developer.nvidia.com/unrealengine)

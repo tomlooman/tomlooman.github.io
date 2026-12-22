@@ -457,4 +457,4 @@ This time around I omitted a lot more of the smaller performance wins to keep it
 If you are interested in learning more about game performance optimization, I have a professional training course used by dozens of AAA studios. Get more information [here](https://tomlooman.com/courses/unrealengine-optimization/) or [reach out directly](/contact/) for more information about team enrollment and studio training.
 
 
-You may follow me on [Twitter/X](https://x.com/t_looman), or [LinkedIn](https://www.linkedin.com/in/tomlooman/) for everything Unreal Engine performance related!
+You may follow me on [LinkedIn](https://www.linkedin.com/in/tomlooman/) for everything Unreal Engine performance related!

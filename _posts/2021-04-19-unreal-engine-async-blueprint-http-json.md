@@ -158,5 +158,3 @@ That's it! This short tutorial is a bit of a two-in-one as both concepts (latent
 JSON is not Blueprint exposed by default in Unreal Engine, there are some (free) Plugins available ([here](https://www.unrealengine.com/marketplace/en-US/product/varest-plugin) and [here](https://www.unrealengine.com/marketplace/en-US/product/json-blueprint)) which can handle everything we just created and much more.
 
 On a localization side note: If you want to localize the (MOTD) text you can provide multiple Keys in your JSON for all supported languages and use the [active language](https://docs.unrealengine.com/en-US/BlueprintAPI/Utilities/Internationalization/GetCurrentLanguage/index.html) in the game to grab the specific language string from the JSON.
-
-For more Unreal Engine Tutorials, [follow me on Twitter](https://twitter.com/t_looman) and subscribe below!

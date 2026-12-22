@@ -463,5 +463,3 @@ Additional changes I found:
 I ended up stripping quite some optimization and performance related notes as it became a massive list, which is in and of itself amazing to know that 5.6 received so many optimizations! The remaining list is still the most important bits you should know if you don't have the time to read through the entire thing or if you needed some more context on a few of the often sparsely explained notes.
 
 Additionally, certain features such as Substrate are entirely omitted from the highlights as I am personally waiting for this to be production ready before even bothering to look into this deeply.
-
-Don't forget to **subscribe to my newsletter** below to stay informed on Unreal Engine Performance & Optimization topics! And follow me on [Twitter/X](https://x.com/t_looman)!

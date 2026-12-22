@@ -147,8 +147,6 @@ Keep in mind that you'll need to change the animation system slightly as it curr
 
 You now have a strong basis for creating animations in C++, driving a wide variety of systems. There is certainly more to implement such as looping, ping-pong playback, different value types (eg. Vectors and Colors). I will leave that up to you for now, maybe if you see this article in the future the subsystem will have been expanded already! You can find the source and other interesting C++ systems in the [Action Roguelike project on GitHub](https://github.com/tomlooman/ActionRoguelike).
 
-To be notified of more C++ articles like this one, subscribe to the newsletter below.
-
 ## References
 
 - [Implementation Example Source Code](https://github.com/tomlooman/ActionRoguelike/blob/89d1e3c5fd9915c3739f944c6fffd744ffc5758a/Source/ActionRoguelike/World/RogueTreasureChest.cpp#L62) available on GitHub
