@@ -7,3 +7,7 @@ declare module '*.svg' {
   const content: string;
   export default content;
 }
+
+interface Window {
+  plausible?: (event: string, options?: { props?: Record<string, string> }) => void;
+}
